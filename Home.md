@@ -1,3 +1,6 @@
+## Possy, src/position.rs
+Position is handled by a resource which tracks where specific entities are & what set of entities are on specific locations. Each floor gets its own hashmap in order to have somewhat acceptable find-within-area queries. Previously an index of colliding entities was maintained, but as movement has moved away from transactional batches the need to iterate over the set of all colliding instances as vanished
+
 ## Ticker, src/tick.rs
 Ticker manages events. Originally started as an event queue which drained every frame, it expanded to carry future events to handle thrown physics & multi frame melee instances
 
